@@ -5,3 +5,4 @@
 - 2023-10-31: wire up wallet connect
 - 2023-11-07: configure hardhat network
 - 2023-11-07: fix nonce handling in mint
+- 2023-11-07: fix royalty calculation
