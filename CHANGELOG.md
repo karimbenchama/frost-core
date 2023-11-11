@@ -8,3 +8,4 @@
 - 2023-11-07: fix royalty calculation
 - 2023-11-09: fix royalty calculation
 - 2023-11-11: add collection config
+- 2023-11-11: document deployment steps
