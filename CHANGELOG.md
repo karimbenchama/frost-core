@@ -7,3 +7,4 @@
 - 2023-11-07: fix nonce handling in mint
 - 2023-11-07: fix royalty calculation
 - 2023-11-09: fix royalty calculation
+- 2023-11-11: add collection config
